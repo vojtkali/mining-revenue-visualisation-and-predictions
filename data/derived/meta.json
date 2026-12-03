@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-01",
-  "czk": 22.33,
-  "czkSource": "ČNB, 2026-12-01",
-  "fetchedAt": "2026-12-02T02:47:57.482960+00:00",
+  "updated": "2026-12-02",
+  "czk": 22.4,
+  "czkSource": "ČNB, 2026-12-02",
+  "fetchedAt": "2026-12-03T07:36:28.646089+00:00",
   "dataSource": "Coin Metrics Community API",
   "priceConvention": "UTC daily close; network reward and hashrate trailing 7-day mean"
 }
